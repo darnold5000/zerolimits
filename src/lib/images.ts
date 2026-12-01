@@ -1,7 +1,7 @@
 const BASE = "https://zerolimitsbaseball.com/wp-content/uploads/2024/10";
 
 export const IMAGES = {
-  logo: `${BASE}/Zero-Limits.png`,
+  logo: "/images/zero-limits-favicon.png",
   favicon: "/images/zero-limits-favicon.png",
   hero: "/images/facility/tunnels-wide.jpg",
   action: `${BASE}/WhatsApp-Image-2024-10-08-at-20.36.43_aaf2b44a-1.jpg`,
